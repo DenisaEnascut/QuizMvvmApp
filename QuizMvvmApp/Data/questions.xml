@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<QuizData>
+  <!-- EASY (10 intrebari) -->
+  <Question Level="Easy" IsMultipleChoice="false">
+    <Text>Care este capitala Romaniei?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Bucuresti</Answer>
+      <Answer IsCorrect="false">Cluj-Napoca</Answer>
+      <Answer IsCorrect="false">Iasi</Answer>
+      <Answer IsCorrect="false">Timisoara</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Easy" IsMultipleChoice="false">
+    <Text>Cate luni are un an calendaristic obisnuit?</Text>
+    <Answers>
+      <Answer IsCorrect="true">12</Answer>
+      <Answer IsCorrect="false">10</Answer>
+      <Answer IsCorrect="false">11</Answer>
+      <Answer IsCorrect="false">13</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Easy" IsMultipleChoice="false">
+    <Text>Care este cel mai mare ocean de pe Pamant?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Oceanul Pacific</Answer>
+      <Answer IsCorrect="false">Oceanul Atlantic</Answer>
+      <Answer IsCorrect="false">Oceanul Indian</Answer>
+      <Answer IsCorrect="false">Oceanul Arctic</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Easy" IsMultipleChoice="true">
+    <Text>Care dintre urmatoarele sunt anotimpuri?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Primavara</Answer>
+      <Answer IsCorrect="true">Toamna</Answer>
+      <Answer IsCorrect="false">Luni</Answer>
+      <Answer IsCorrect="false">Decembrie</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Easy" IsMultipleChoice="false">
+    <Text>Ce planeta este cunoscuta drept Planeta Rosie?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Marte</Answer>
+      <Answer IsCorrect="false">Venus</Answer>
+      <Answer IsCorrect="false">Jupiter</Answer>
+      <Answer IsCorrect="false">Mercur</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Easy" IsMultipleChoice="false">
+    <Text>Care este cel mai lung fluviu din Romania?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Dunarea</Answer>
+      <Answer IsCorrect="false">Muresul</Answer>
+      <Answer IsCorrect="false">Oltul</Answer>
+      <Answer IsCorrect="false">Prutul</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Easy" IsMultipleChoice="true">
+    <Text>Care dintre urmatoarele sunt culori primare traditionale in pictura?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Rosu</Answer>
+      <Answer IsCorrect="true">Galben</Answer>
+      <Answer IsCorrect="false">Verde</Answer>
+      <Answer IsCorrect="false">Roz</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Easy" IsMultipleChoice="false">
+    <Text>Cate continente sunt in mod obisnuit recunoscute pe Pamant?</Text>
+    <Answers>
+      <Answer IsCorrect="true">7</Answer>
+      <Answer IsCorrect="false">5</Answer>
+      <Answer IsCorrect="false">6</Answer>
+      <Answer IsCorrect="false">8</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Easy" IsMultipleChoice="false">
+    <Text>Cine a pictat celebra lucrare Mona Lisa?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Leonardo da Vinci</Answer>
+      <Answer IsCorrect="false">Pablo Picasso</Answer>
+      <Answer IsCorrect="false">Vincent van Gogh</Answer>
+      <Answer IsCorrect="false">Michelangelo</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Easy" IsMultipleChoice="false">
+    <Text>Care este cel mai mare mamifer terestru?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Elefantul african</Answer>
+      <Answer IsCorrect="false">Ursul polar</Answer>
+      <Answer IsCorrect="false">Rinocerul alb</Answer>
+      <Answer IsCorrect="false">Girafa</Answer>
+    </Answers>
+  </Question>
+
+  <!-- MEDIUM (10 intrebari) -->
+  <Question Level="Medium" IsMultipleChoice="false">
+    <Text>In ce an a inceput Primul Razboi Mondial?</Text>
+    <Answers>
+      <Answer IsCorrect="true">1914</Answer>
+      <Answer IsCorrect="false">1918</Answer>
+      <Answer IsCorrect="false">1939</Answer>
+      <Answer IsCorrect="false">1905</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Medium" IsMultipleChoice="false">
+    <Text>Care este capitala Japoniei?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Tokyo</Answer>
+      <Answer IsCorrect="false">Kyoto</Answer>
+      <Answer IsCorrect="false">Osaka</Answer>
+      <Answer IsCorrect="false">Sapporo</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Medium" IsMultipleChoice="true">
+    <Text>Care dintre urmatoarele tari se invecineaza cu Romania?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Bulgaria</Answer>
+      <Answer IsCorrect="true">Ucraina</Answer>
+      <Answer IsCorrect="false">Grecia</Answer>
+      <Answer IsCorrect="false">Polonia</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Medium" IsMultipleChoice="false">
+    <Text>Ce simbol chimic are aurul in tabelul periodic?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Au</Answer>
+      <Answer IsCorrect="false">Ag</Answer>
+      <Answer IsCorrect="false">Fe</Answer>
+      <Answer IsCorrect="false">Cu</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Medium" IsMultipleChoice="false">
+    <Text>Care este cel mai inalt varf muntos din lume?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Everest</Answer>
+      <Answer IsCorrect="false">K2</Answer>
+      <Answer IsCorrect="false">Mont Blanc</Answer>
+      <Answer IsCorrect="false">Kilimanjaro</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Medium" IsMultipleChoice="true">
+    <Text>Care dintre urmatoarele planete din Sistemul Solar sunt planete gazoase?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Jupiter</Answer>
+      <Answer IsCorrect="true">Saturn</Answer>
+      <Answer IsCorrect="false">Marte</Answer>
+      <Answer IsCorrect="false">Mercur</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Medium" IsMultipleChoice="false">
+    <Text>Cine a scris romanul Ion?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Liviu Rebreanu</Answer>
+      <Answer IsCorrect="false">Mihai Eminescu</Answer>
+      <Answer IsCorrect="false">Ioan Slavici</Answer>
+      <Answer IsCorrect="false">Camil Petrescu</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Medium" IsMultipleChoice="false">
+    <Text>Care este cea mai intinsa tara din lume ca suprafata?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Rusia</Answer>
+      <Answer IsCorrect="false">Canada</Answer>
+      <Answer IsCorrect="false">China</Answer>
+      <Answer IsCorrect="false">Statele Unite</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Medium" IsMultipleChoice="false">
+    <Text>Ce instrument masoara cutremurele?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Seismograful</Answer>
+      <Answer IsCorrect="false">Barometrul</Answer>
+      <Answer IsCorrect="false">Higrometrul</Answer>
+      <Answer IsCorrect="false">Anemometrul</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Medium" IsMultipleChoice="false">
+    <Text>In ce oras se afla celebra Colosseum?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Roma</Answer>
+      <Answer IsCorrect="false">Atena</Answer>
+      <Answer IsCorrect="false">Madrid</Answer>
+      <Answer IsCorrect="false">Lisabona</Answer>
+    </Answers>
+  </Question>
+
+  <!-- HARD (10 intrebari) -->
+  <Question Level="Hard" IsMultipleChoice="false">
+    <Text>Care este cel mai adanc punct cunoscut de pe Pamant?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Groapa Marianelor</Answer>
+      <Answer IsCorrect="false">Groapa Filipinelor</Answer>
+      <Answer IsCorrect="false">Groapa Puerto Rico</Answer>
+      <Answer IsCorrect="false">Groapa Java</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Hard" IsMultipleChoice="false">
+    <Text>Cine a formulat legile miscarii si legea atractiei universale?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Isaac Newton</Answer>
+      <Answer IsCorrect="false">Galileo Galilei</Answer>
+      <Answer IsCorrect="false">Johannes Kepler</Answer>
+      <Answer IsCorrect="false">Nikola Tesla</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Hard" IsMultipleChoice="true">
+    <Text>Care dintre urmatoarele sunt elemente chimice din categoria gazelor nobile?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Neon</Answer>
+      <Answer IsCorrect="true">Argon</Answer>
+      <Answer IsCorrect="false">Clor</Answer>
+      <Answer IsCorrect="false">Potasiu</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Hard" IsMultipleChoice="false">
+    <Text>Care a fost prima tara care a acordat drept de vot universal femeilor la nivel national?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Noua Zeelanda</Answer>
+      <Answer IsCorrect="false">Finlanda</Answer>
+      <Answer IsCorrect="false">Suedia</Answer>
+      <Answer IsCorrect="false">Elvetia</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Hard" IsMultipleChoice="false">
+    <Text>In ce an a avut loc aselenizarea misiunii Apollo 11?</Text>
+    <Answers>
+      <Answer IsCorrect="true">1969</Answer>
+      <Answer IsCorrect="false">1961</Answer>
+      <Answer IsCorrect="false">1972</Answer>
+      <Answer IsCorrect="false">1957</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Hard" IsMultipleChoice="true">
+    <Text>Care dintre urmatoarele opere apartin lui William Shakespeare?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Hamlet</Answer>
+      <Answer IsCorrect="true">Macbeth</Answer>
+      <Answer IsCorrect="false">Don Quijote</Answer>
+      <Answer IsCorrect="false">Faust</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Hard" IsMultipleChoice="false">
+    <Text>Care este capitala Australiei?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Canberra</Answer>
+      <Answer IsCorrect="false">Sydney</Answer>
+      <Answer IsCorrect="false">Melbourne</Answer>
+      <Answer IsCorrect="false">Perth</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Hard" IsMultipleChoice="false">
+    <Text>Ce stramtoare separa Europa de Africa in punctul cel mai apropiat?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Stramtoarea Gibraltar</Answer>
+      <Answer IsCorrect="false">Stramtoarea Bosfor</Answer>
+      <Answer IsCorrect="false">Stramtoarea Ormuz</Answer>
+      <Answer IsCorrect="false">Stramtoarea Bering</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Hard" IsMultipleChoice="false">
+    <Text>Cine a compus simfonia a noua, cunoscuta si pentru Oda bucuriei?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Ludwig van Beethoven</Answer>
+      <Answer IsCorrect="false">Wolfgang Amadeus Mozart</Answer>
+      <Answer IsCorrect="false">Johann Sebastian Bach</Answer>
+      <Answer IsCorrect="false">Franz Schubert</Answer>
+    </Answers>
+  </Question>
+
+  <Question Level="Hard" IsMultipleChoice="false">
+    <Text>Care este cel mai abundent gaz din atmosfera terestra?</Text>
+    <Answers>
+      <Answer IsCorrect="true">Azotul</Answer>
+      <Answer IsCorrect="false">Oxigenul</Answer>
+      <Answer IsCorrect="false">Dioxidul de carbon</Answer>
+      <Answer IsCorrect="false">Argonul</Answer>
+    </Answers>
+  </Question>
+</QuizData>
